@@ -1,0 +1,5 @@
+*.csv
+*_key.txt
+*_api_key.txt
+.env
+__pycache__/
